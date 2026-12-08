@@ -1,0 +1,11 @@
+{
+  "name": "Immobilier Guinée",
+  "short_name": "ImmoGuinée",
+  "description": "Gestion locative simple pour la Guinée",
+  "start_url": "./index.html#/dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#102a43",
+  "icons": []
+}

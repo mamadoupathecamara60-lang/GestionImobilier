@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <meta name="description" content="Gestion locative simple et mobile-first pour la Guinée.">
+  <title>Immobilier Guinée — Gestion locative</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#/dashboard"><span class="brand-mark"><i class="bi bi-buildings-fill"></i></span><span>Immo<span class="brand-accent">Guinée</span><small>Gestion locative</small></span></a>
+      <div class="workspace-label">ESPACE DE GESTION</div>
+      <nav class="nav flex-column" aria-label="Navigation principale">
+        <a class="nav-link" href="#/dashboard" data-route="dashboard"><i class="bi bi-grid-1x2"></i> Tableau de bord</a>
+        <a class="nav-link" href="#/properties" data-route="properties"><i class="bi bi-buildings"></i> Biens immobiliers</a>
+        <a class="nav-link" href="#/tenants" data-route="tenants"><i class="bi bi-people"></i> Locataires</a>
+        <a class="nav-link" href="#/payments" data-route="payments"><i class="bi bi-wallet2"></i> Encaissements</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="offline-pill"><span class="status-dot"></span><span id="connection-label">Application prête</span></div><div class="user-mini"><div class="avatar">MG</div><div><strong>Gestionnaire</strong><small>Conakry, Guinée</small></div></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="btn icon-button d-lg-none" id="menu-toggle" aria-label="Ouvrir le menu"><i class="bi bi-list"></i></button><div class="breadcrumb-label">Espace de gestion <span>/</span> <strong id="page-title">Tableau de bord</strong></div><div class="topbar-actions"><span class="today-label" id="today-label"></span><button class="btn icon-button" id="install-button" hidden title="Installer l’application"><i class="bi bi-download"></i></button><div class="avatar avatar-small">MG</div></div></header>
+      <div class="page-content" id="app" aria-live="polite"></div>
+      <footer class="footer-note">Immobilier Guinée <span>•</span> Prototype MVP — données enregistrées sur cet appareil</footer>
+    </main>
+  </div>
+  <div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="app-toast" class="toast align-items-center text-bg-dark border-0" role="status"><div class="d-flex"><div class="toast-body" id="toast-message"></div><button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Fermer"></button></div></div></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/app.js" defer></script>
+</body>
+</html>
